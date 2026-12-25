@@ -1,125 +1,47 @@
-# Hi, I'm Farkhan Maulana 👋
+# Farkhan Maulana
 
-📍 **Jakarta, Indonesia** | 🚀 **Full Stack Developer** | 💼 **2+ Years Experience**
+**Software Engineer · Tech–Business Hybrid · Enterprise Systems & Fintech IT Operations**  
+Jakarta, Indonesia · [farkhanmaul.id](https://farkhanmaul.id)
 
-> Fast learner with deep passion for technology – adaptable, versatile, and ready to embrace the AI revolution. Constantly evolving, always curious, and committed to staying ahead in the rapidly changing tech landscape.
-
----
-
-## 🎯 About Me
-
-- 🔭 **Full Stack Developer** specializing in enterprise applications
-- 🌱 **Continuous Learner** - Always exploring new technologies & best practices
-- ⚡ **Problem Solver** - Turning business requirements into scalable solutions
-- 🤝 **Team Player** - Collaborating with cross-functional teams
-- 💡 **Clean Code Advocate** - Focused on maintainability & performance
+Technology professional building and operating enterprise systems across fintech IT operations, banking, and software engineering — combining full-stack development, SQL data reconciliation, system analysis, and AI-assisted workflows.
 
 ---
 
-## 🚀 Current Projects
+### Highlights
 
-### Live Applications
-
-- 💪 [Fitness Guide](https://farkhanmaul.github.io/fitness/) - Comprehensive fitness exercise guide covering CrossFit, Hyrox, and military training movements with workout programs and progress tracking
-- 🎯 [Spinner App](https://farkhanmaul.github.io/spinner/) - Advanced random name picker with smooth wheel animations, sound effects, and confetti celebrations
-- 🎬 [MovieHanz Portal](https://farkhanmaul.github.io/movie-hanz/) - Modern React web app for exploring movies and TV shows with TMDb integration
-- 📊 [Sort Algorithm Visualize](https://farkhanmaul.github.io/sort-algo-visualize/) - Sorting algorithm visualization tool built with Rust and WebAssembly featuring Bubble Sort, Quick Sort, and Merge Sort
-- 🌍 [Countries](https://farkhanmaul.github.io/countries/) - Countries data application with comprehensive information
-- 🌡️ [Temp Converter](https://farkhanmaul.github.io/temp-converter/) - Temperature conversion utility
-- 📖 [Quran Project](https://farkhanmaul.github.io/quran-project/) - Quran application project
-- 🎨 [Hidden Crucials](https://farkhanmaul.github.io/hidden-crucials/) - Advanced programming concepts exploration
-- 💻 [Proglang Concept](https://farkhanmaul.github.io/proglang-concept/) - Programming language concepts and implementations
-
-### Course Projects
-
-- 📝 [Notes App Backend](https://github.com/farkhanmaul/notes-app-back-end-advanced) - Advanced backend with authentication, CRUD operations, and data storage (Dicoding)
-- 📚 [Bookshelf Apps](https://github.com/farkhanmaul/bookshelf-apps) - Book management application with CRUD functionality (Dicoding submission)
-- 🔌 [Bookshelf API](https://github.com/farkhanmaul/bookshelf-api) - RESTful API for bookshelf application (Dicoding)
-- 🔧 [REST API Simple](https://github.com/farkhanmaul/restAPI-simple) - Simple RESTful API implementation guide in JavaScript
-- ✂️ [Simple CRUD](https://github.com/farkhanmaul/simple-crud) - Basic CRUD operations project
-- 👟 [VANS x HANZ](https://github.com/farkhanmaul/vans-x-hanz) - E-commerce website (Dicoding submission)
-- 📱 [Mobile Programming](https://github.com/farkhanmaul/211850231-pemrograman-mobile) - Mobile app development course collection
-- ✂️ [Hanz Barbershop](https://github.com/farkhanmaul/hanz-barbershop) - Barbershop booking app (Mobile final project)
-- 🚗 [Hanz Car](https://github.com/farkhanmaul/hanz-car) - Dynamic web programming final project
-- 🌐 [Web Programming Final](https://github.com/farkhanmaul/web-programming-final-project) - Final project for basic web programming course
-- 💻 [Dynamic Web Programming](https://github.com/farkhanmaul/211850731-pemrograman-web-dinamis) - Collection of dynamic web projects
-- 🧮 [Calculator PWEB](https://github.com/farkhanmaul/calculator-pweb) - Basic web calculator for programming course
-- 🎓 [Programming Algorithms](https://github.com/farkhanmaul/211820230-algoritma-pemrograman) - Algorithm implementations and solutions
-- 📐 [Discrete Mathematics](https://github.com/farkhanmaul/211820631-matematika-diskrit) - Mathematical algorithms & concepts
-- 💻 [Programming Basics](https://github.com/farkhanmaul/211810230-dasar-pemrograman) - Fundamental programming exercises
-- 🧠 [Artificial Intelligence](https://github.com/farkhanmaul/211840531-kecerdasan-buatan) - AI course implementations
-- 🖥️ [Operating Systems](https://github.com/farkhanmaul/211830531-sistem-operasi) - OS programming assignments
-- 🎨 [Computer Graphics](https://github.com/farkhanmaul/211840231-grafika-komputer) - Graphics programming projects
+- **Web CV & Portfolio:** [farkhanmaul.id](https://farkhanmaul.id) — zero-JS static Astro site deployed on Cloudflare Pages (`100/100` Lighthouse).
+- **Experience:** IT Operations at **Kredinesia (PT Kreditku Teknologi Indonesia)** · Full Stack Developer at **PT Mitra Mandiri Informatika** · Full Stack Engineer at **PT Bank Negara Indonesia (BNI)** · Software Developer Intern at **EMTEK / PT Abhimata Citra Abadi**.
+- **Education:** B.CS. Informatics, **Universitas Ahmad Dahlan** (GPA 3.88/4.00, Cumlaude) · **Bangkit Academy** Cloud Computing Cohort (2023).
 
 ---
 
-## 🛠️ Tech Stack
+### Selected Repositories
 
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
+- [**web-farkhanmaul**](https://github.com/farkhanmaul/web-farkhanmaul) — Personal CV website ([farkhanmaul.id](https://farkhanmaul.id)) built with Astro, strict security headers, and automated Lighthouse CI.
+- [**gymlog**](https://github.com/farkhanmaul/gymlog) — Static personal gym log, body composition dashboard, and CrossFit/Hyrox fitness guide ([uratnadi.id](http://uratnadi.id)).
+- [**vibe-movie-db**](https://github.com/farkhanmaul/vibe-movie-db) — Movie & TV database explorer using TMDB API and React ([live demo](https://farkhanmaul.github.io/vibe-movie-db/)).
+- [**note-balungpisah**](https://github.com/farkhanmaul/note-balungpisah) — Public architecture analysis, issue reports, and LLM gateway security audit notes for Balung Pisah.
+- [**homebase**](https://github.com/farkhanmaul/homebase) — Interactive pixel-art virtual office hangout prototype (Next.js/Vinext + PocketBase).
+- [**note-comptia**](https://github.com/farkhanmaul/note-comptia) — CompTIA Tech+ interactive study and exam prep lab (Next.js + React).
+
+#### Repository Naming Convention
+- `uad-*` — University coursework & final projects (Universitas Ahmad Dahlan)
+- `learn-*` — Bootcamp, Dicoding, and Frontend Mentor learning projects
+- `vibe-*` — Early web utility & API prototypes
+- `note-*` — Technical documentation, audits, and study notes
 
 ---
 
-## 📊 GitHub Analytics
+### Core Stack
 
-<div align="center">
-
-<table>
-  <tr>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=farkhanmaul&layout=compact&theme=react&hide_border=true&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866" height="192px"/>
-    </td>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api?username=farkhanmaul&show_icons=true&theme=react&hide_border=true&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866" height="192px"/>
-    </td>
-  </tr>
-</table>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=farkhanmaul&theme=react&hide_border=true&background=1F222E&stroke=0000&ring=F85D7F&fire=F85D7F&currStreakLabel=F85D7F" alt="farkhanmaul" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=farkhanmaul&theme=react-dark&bg_color=1F222E&hide_border=true&line=F85D7F&point=F8D866" alt="farkhanmaul"/>
-
-</div>
+`Java` · `Spring Boot` · `JavaScript / TypeScript` · `Node.js` · `Express` · `Angular` · `Astro` · `MySQL` · `PostgreSQL` · `SQL Server` · `Oracle` · `Metabase` · `Docker` · `Cloudflare` · `Google Cloud`
 
 ---
 
-## 🏆 Achievements
+### Connect
 
-- 🎓 **GPA 3.88/4.00** - Universitas Ahmad Dahlan (2024)
-- 🌟 **Bangkit Academy Graduate** - Google-led career readiness program (2023)
-- 👨‍🏫 **Laboratory Assistant** - Informatics Logic & Basic Computer Systems
-- 🏅 **Google Cloud Mentor** - Computing Foundations mentorship program
-- 📊 **39+ GitHub Repositories** - Showcasing continuous learning and development journey
-
----
-
-## 📫 Let's Connect
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/farkhanmaul)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/farkhanmaul)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/farkhanmaul)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/farkhanmaul)
-[![Google Dev](https://img.shields.io/badge/Google%20Dev-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://developers.google.com/profile/u/102081039922458329998)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:farkhanmaul25@gmail.com)
-
----
-
-Happy to contribute! Feel free to reach out if you need anything.
-
-🙏 **Thanks for stopping by!** Feel free to explore my repositories or reach out for collaboration.
+- Website: [farkhanmaul.id](https://farkhanmaul.id)
+- LinkedIn: [linkedin.com/in/farkhanmaul](https://www.linkedin.com/in/farkhanmaul/)
+- Google Developer Profile: [g.dev/farkhanmaul](https://g.dev/farkhanmaul)
+- Google Cloud Skills: [skills.google/public_profiles/85bd4c2d-51a7-42f9-998f-ac8d889127b8](https://www.skills.google/public_profiles/85bd4c2d-51a7-42f9-998f-ac8d889127b8)
+- Telegram: [t.me/farkhanmaul](https://t.me/farkhanmaul) · X: [x.com/farkhanmaul](https://x.com/farkhanmaul) · Instagram: [instagram.com/farkhanmaul](https://www.instagram.com/farkhanmaul/)
