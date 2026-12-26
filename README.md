@@ -1,6 +1,6 @@
 # Farkhan Maulana
 
-**Software Engineer · Tech–Business Hybrid · AI Workflow & Enterprise Systems**  
+**Software Engineer · Tech–Business Hybrid · AI Workflows & Enterprise Systems**  
 Jakarta, Indonesia · [farkhanmaul.id](https://farkhanmaul.id) · Open to engineering roles, AI workflow advisory, and technical collaboration.
 
 Building reliable web applications, enterprise fintech operations systems, and practical AI-assisted automation — combining full-stack development, SQL data reconciliation, system analysis, and edge-first web performance.
@@ -13,27 +13,17 @@ Building reliable web applications, enterprise fintech operations systems, and p
 | :--- | :--- | :--- |
 | **Personal CV & Portfolio** | [farkhanmaul.id](https://farkhanmaul.id) | Astro 7 static site on Cloudflare Pages · `100/100` Lighthouse · strict CSP & zero third-party trackers |
 | **UratNadi** | [uratnadi.id](https://uratnadi.id) | Practical health, strength, nutrition, and habit engineering portal (Astro 7 + Cloudflare Edge) |
-| **UratNadi Log** | [log.uratnadi.id](https://log.uratnadi.id) | Personal gym, workout progression, and body-composition telemetry dashboard |
-| **CPNS Prep Portal** | [cpns.farkhanmaul.id](https://cpns.farkhanmaul.id) | Interactive SKD/CPNS practice portal backed by live quiz API (`cpns-api.farkhanmaul.id`) |
 | **Movie DB** | [movie.farkhanmaul.id](https://movie.farkhanmaul.id) | High-performance Movie & TV explorer in Astro 7 + Cloudflare Pages Edge TMDB proxy |
+| **CPNS Prep Portal** | [cpns.farkhanmaul.id](https://cpns.farkhanmaul.id) | Interactive SKD/CPNS practice portal backed by live quiz API |
 
 ---
 
-### Selected Open-Source & Public Repositories
+### Selected Repositories
 
-- [**web-farkhanmaul**](https://github.com/farkhanmaul/web-farkhanmaul) — Personal portfolio & CV ([farkhanmaul.id](https://farkhanmaul.id)) with strict security headers, `llms.txt`, and automated checks.
-- [**web-uratnadi**](https://github.com/farkhanmaul/web-uratnadi) — Health & habit engineering publication ([uratnadi.id](https://uratnadi.id)).
-- [**uratnadi-log**](https://github.com/farkhanmaul/uratnadi-log) — Workout progression & body composition analytics ([log.uratnadi.id](https://log.uratnadi.id)).
+- [**web-uratnadi**](https://github.com/farkhanmaul/web-uratnadi) — Health, strength, and habit engineering portal ([uratnadi.id](https://uratnadi.id)) built with Astro 7, strict security headers, and automated CI quality gates.
+- [**vibe-movie-db**](https://github.com/farkhanmaul/vibe-movie-db) — High-performance Movie & TV database ([movie.farkhanmaul.id](https://movie.farkhanmaul.id)) powered by Astro 7 and a server-side Cloudflare Pages Edge TMDB proxy.
 - [**note-balungpisah**](https://github.com/farkhanmaul/note-balungpisah) — Public architecture review, issue reports, and LLM gateway security audit notes.
-- [**homebase**](https://github.com/farkhanmaul/homebase) — Interactive pixel-art virtual office prototype (Next.js + PocketBase).
-- [**note-comptia**](https://github.com/farkhanmaul/note-comptia) — CompTIA Tech+ interactive study and exam prep lab.
-
-#### Repository Naming Convention
-- `web-*` — Production web applications & portals
-- `uad-*` — University coursework & final projects (Universitas Ahmad Dahlan)
-- `learn-*` — Bootcamp, Dicoding, and Frontend Mentor learning repositories
-- `vibe-*` — Web utility & API apps
-- `note-*` — Technical documentation, security audits, and study notes
+- [**note-comptia**](https://github.com/farkhanmaul/note-comptia) — CompTIA Tech+ interactive study and exam prep lab (Next.js + React).
 
 ---
 
